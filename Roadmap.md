@@ -3,7 +3,7 @@ We will go through each chapter sequentially. I will do the even chapters, @curi
 * Fixing broken links to assets
 * Fixing typos
 * Finding conceptual errors and hot fixing them. Comment near them and raise an issue if they are taking too much time to research.
-* Raising issues and adding comments for concepts that might needed to be added
+* Raising issues and adding comments for concepts that might need to be added
 * Checking if the code blocks are working.
 
 # Phase 2:
@@ -13,6 +13,7 @@ At this point, having gone through the whole textbook, we will know the flow of 
     2. Make the language of the book more friendly and conversational.
     3. Add exercises to the end of every chapter to reinforce what the learner has just learned.
     4. Adding new concepts to chapters.
+    5. Adding entirely new chapters or splitting existing ones if the need arises. New Chapters include but not limited to:
         - Add a section on MAD stuff
           - decorators
           - generators
@@ -21,7 +22,6 @@ At this point, having gone through the whole textbook, we will know the flow of 
           - Take a dataset
           - Basic operations
           - Use MNIST, IRIS
-    5. Adding entirely new chapters or splitting existing ones if the need arises.
 * Make use of [admonitions ](https://squidfunk.github.io/mkdocs-material/reference/admonitions/?h=admo)for concepts that are slightly off-topic or interesting trivia
 * Adding a [glossary and abbreviations](https://squidfunk.github.io/mkdocs-material/reference/tooltips/#adding-abbreviations)
 * Use [footnotes](https://squidfunk.github.io/mkdocs-material/reference/footnotes/) to credit sources
