@@ -1,5 +1,5 @@
 # Phase 1: 
-We will go through each chapter sequentially. I will do the even chapters, @curiouscat1906 will do the odd chapters.
+We will go through each chapter sequentially. @Bharath314 will do the even chapters, @curiouscat1906 will do the odd chapters.
 * Fixing broken links to assets
 * Fixing typos
 * Finding conceptual errors and hot fixing them. Comment near them and raise an issue if they are taking too much time to research.
@@ -32,7 +32,7 @@ At this point, having gone through the whole textbook, we will know the flow of 
 When phase 2 ends, the textbook will be essentially complete. At this point, we could work on the styling and proofreading. A few things I have in mind:
 * Make the site more mobile friendly.
 * Change the color scheme of the wiki to match the red/yellow color scheme of IIT Madras
-* Port as many diagrams as possible to html rendered versions. Will have to look into a good solution. #7 
+* Port as many diagrams as possible to html rendered versions. Will have to look into a good solution.  
 * Having the chapters peer reviewed
 * Finishing touches
 
